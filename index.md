@@ -10,9 +10,9 @@ series: Trinitatiszeit 2023
 summary: "In Jesus zeigt Gott seine ganze Menschenfreundlichkeit. In Jesus umarmt und segnet er die, die sonst ausgegrenzt werden. Jesus selbst ist auch Gottes Anspruch an uns. Sind wir die Hände des umarmenden Gottes?"
 source: pfarrplaner
 source_id: "402@www.pfarrplaner.de"
-cover: cover.
+cover: herzenssache.jpg
 cover_alt: "Titelbild zur Predigt \"Herzenssache\"."
-audio: audio.mp3
+audio: herzenssache.mp3
 audio_duration: "16:47"
 legacy_id: 400
 events:
